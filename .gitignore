@@ -1,0 +1,36 @@
+# ===== 含密钥的配置文件（不要上传）=====
+# 里面是 MySQL 密码和微信 AppSecret，模板见同目录 *.example.yml
+src/main/resources/application.yml
+src/main/resources/application-prod.yml
+src/main/resources/application-test.yml
+
+# ===== 构建产物 =====
+target/
+*.jar
+*.war
+*.class
+
+# ===== 日志 =====
+logs/
+*.log
+
+# ===== IDE / 编辑器 =====
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+*.swp
+
+# ===== 系统文件 =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== 本地临时与备份 =====
+*.tmp
+*.bak
+backup/
